@@ -1,43 +1,40 @@
-<h1 align="center">Curso RocketSeat</h1>
+# Pedro Fonseca — site pessoal
 
-<p align="center">
-Programa exclusivo e gratuito, promovido pela Rocketseat para ensino de tecnologias WEB.
-</p>
+Perfil profissional interativo desenvolvido com React, TypeScript e Vite. Apresenta a atuação de Pedro Henrique Silveira Fonseca em programação, desenvolvimento de sistemas, APIs e automação, além das empresas que coordena, formação e contatos.
 
-<p align="center">
-  <a href="#-tecnologias">Tecnologias</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#-projeto">Projeto</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#-layout">Layout</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#memo-licença">Licença</a>
-</p>
+## Estrutura
 
-<p align="center">
-  <img alt="License" src="./assets/Cover.jpg">
-</p>
+- `src/sections/`: apresentação, sobre, empresas, experiência, projetos, formação e contato em componentes independentes.
+- `src/components/`: elementos compartilhados de navegação e rodapé.
+- `src/data/profile.ts`: links e dados públicos em um único lugar.
+- `src/styles/`: estilos por seção, navegação lateral no desktop, menu no celular e movimentos com suporte a movimento reduzido.
+- `public/`: marcas e imagens otimizadas que entram no build estático.
 
-<br>
+## Desenvolvimento
 
-## 🚀 Tecnologias
+```sh
+npm install
+npm run dev
+```
 
-Esse projeto foi desenvolvido com as seguintes tecnologias:
+Para validar o build:
 
-- HTML e CSS
-- JavaScript
-- Git e Github
-- Figma
+```sh
+npm run build
+```
 
-## 💻 Projeto
+O Vite gera a versão estática em `docs/`, com o caminho base `/dev.web_rocketseat/` para GitHub Pages. A publicação usa a pasta `docs` da branch `main`.
 
-Trabalho executado em estudo em conjunto com a RocketSeat.
+A seção de projetos consulta os repositórios públicos do GitHub em tempo real e oferece um botão para atualizar a lista. Em caso de indisponibilidade da API, o link para o perfil permanece visível.
 
-## 🔖 Layout
+## Marca para redes sociais
 
-Você pode visualizar o layout do projeto através [DESSE LINK](<https://www.figma.com/file/hjbd1C4B4zg4wWX4xWFgyi/DevLinks-%E2%80%A2-Projeto-Discover-(Community)?type=design&node-id=1437-191&mode=design&t=seY3lz9HnevbcuAy-0.>) É necessário ter conta no [Figma](https://figma.com) para acessá-lo.
+- `public/brand/mark.svg`: marca vetorial
+- `public/brand/avatar.png`: avatar quadrado 1080 × 1080
+- `public/brand/avatar-transparent.png`: versão sem fundo
 
-## :memo: Licença
+Os PNGs podem ser regenerados com `python tools/generate_brand.py` (Pillow).
 
-Esse projeto está sob a licença MIT.
+## Fontes do conteúdo
 
----
-
-Feito com ♥ by Rocketseat :wave: [Participe da nossa comunidade!](https://discord.gg/rocketseat)
+As descrições das empresas e os contatos públicos foram conferidos nos sites do [Sabor Caparaó](https://sabor-caparao-site.web.app/) e da [Aurelabs](https://www.aurelabs.com.br/). A formação na UEMG, a atuação como analista de sistemas e a pesquisa acadêmica foram conferidas no [Currículo Lattes](https://busca-cv-lattes.cnpq.br/curriculo/8707674908868752). O cargo de sócio-gerente foi informado por Pedro.
