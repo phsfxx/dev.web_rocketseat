@@ -8,9 +8,9 @@ ROOT = Path(__file__).resolve().parents[1]
 BRAND = ROOT / 'public' / 'brand'
 SIZE = 1080
 AA = 3
-BG = '#0e171d'
-FG = '#e9ece9'
-ACCENT = '#c6ae83'
+BG = '#080d14'
+FG = '#edf5f5'
+ACCENT = '#8ef1d4'
 
 
 def draw_avatar(transparent: bool) -> None:
